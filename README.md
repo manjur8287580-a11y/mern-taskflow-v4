@@ -1,6 +1,13 @@
 # TaskFlow v4 — MERN Stack Project
 
-A clean, full-stack **MERN (MongoDB, Express, React, Node.js)** Task & Project Tracker built for fast deployment on **Vercel** + **GitHub**.
+A clean, full-stack **MERN (MongoDB, Express, React, Node.js)** Task & Project Tracker deployed live on **Vercel** and hosted on **GitHub**.
+
+- **Live Web App:** https://mern-taskflow-v4.vercel.app/
+- **API Health Check:** https://mern-taskflow-v4.vercel.app/api/health
+- **GitHub Repository:** https://github.com/manjur8287580-a11y/mern-taskflow-v4
+- **Project Demonstration PDF:** [`docs/TaskFlow_v4_Demo.pdf`](docs/TaskFlow_v4_Demo.pdf)
+
+![TaskFlow v4 Live Preview](docs/live-preview.png)
 
 ## Tech Stack
 - **MongoDB + Mongoose:** `server/models/Task.js` (automatically connects when `MONGODB_URI` is set; gracefully falls back to seeded in-memory demo mode if omitted)
